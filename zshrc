@@ -131,9 +131,9 @@ bindkey -v
 
 # !! Contents within this block are managed by juliaup !!
 
-path=('/Users/tamasgal/.juliaup/bin' $path)
+path=("${HOME}/.juliaup/bin" $path)
 export PATH
 # Tab completion for juliaup and julia channel selection
-[ -f "/Users/tamasgal/.julia/juliaup/completions/zsh.zsh" ] && source "/Users/tamasgal/.julia/juliaup/completions/zsh.zsh"
+[ -f "${HOME}/.julia/juliaup/completions/zsh.zsh" ] && source "${HOME}/.julia/juliaup/completions/zsh.zsh"
 
 # <<< juliaup initialize <<<
