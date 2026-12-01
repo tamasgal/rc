@@ -104,6 +104,14 @@ else
     osascript -e 'tell application "Terminal" to do script "aerc"' -e 'tell application "Terminal" to activate'
 fi'''
 
+    # A new iTerm2 window running yazi. Terminal if iTerm2 is not installed.
+    alt-shift-y = '''exec-and-forget
+if [ -d /Applications/iTerm.app ] || [ -d "$HOME/Applications/iTerm.app" ]; then
+    osascript -e 'tell application "iTerm"' -e 'set w to (create window with default profile)' -e 'tell current session of w to write text "yazi"' -e 'end tell'
+else
+    osascript -e 'tell application "Terminal" to do script "yazi"' -e 'tell application "Terminal" to activate'
+fi'''
+
     # The Notes app
     alt-shift-n = 'exec-and-forget open -a Notes'
 
@@ -112,9 +120,6 @@ fi'''
 
     # Rocket.Chat, by bundle id: the dotted name does not resolve with 'open -a'
     alt-shift-r = 'exec-and-forget open -b chat.rocket'
-
-    # The Claude app
-    alt-shift-l = 'exec-and-forget open -a Claude'
 
     # ============================================================ Windows
 
@@ -200,6 +205,8 @@ fi'''
     alt-0 = 'view --all'
     alt-shift-0 = 'tag --all'
     alt-tab = 'view --back-and-forth'
+
+    alt-o = 'focus master'
 
     # ============================================================ Monitors
 
