@@ -17,7 +17,7 @@ auto-reload-config = false
 # Rename these freely: the bindings below address tags by position ('--index 3'), not by name, so
 # nothing else has to change. Up to 32 tags are supported; the bindings below only cover the first
 # nine, so bind more keys yourself if you add more.
-tags = ['1-base', '2-web', '3-dev', '4-rse', '5-cad', '6-mmd', '7-com', '8-ai', '9-foo']
+tags = ['1-base', '2-web', '3-dev', '4-rse', '5-cad', '6-phd', '7-com', '8-ai', '9-foo']
 
 # Layout a monitor starts in. Possible values: tile|monocle|floating
 default-layout = 'tile'
@@ -32,12 +32,12 @@ mfact = 0.5
 # Possible values:
 # - Constant:     gaps.outer.top = 8
 # - Per monitor:  gaps.outer.top = [{ monitor.main = 16 }, { monitor."some-pattern" = 32 }, 24]
-gaps.inner.horizontal = 0
-gaps.inner.vertical   = 0
-gaps.outer.left       = 0
-gaps.outer.bottom     = 0
-gaps.outer.top        = 0
-gaps.outer.right      = 0
+gaps.inner.horizontal = 8
+gaps.inner.vertical   = 8
+gaps.outer.left       = 4
+gaps.outer.bottom     = 3
+gaps.outer.top        = 3
+gaps.outer.right      = 4
 
 # Mouse follows focus when the focused monitor changes
 on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
